@@ -22,4 +22,8 @@ public class ApplicationFilterRequest {
     String nid;
     String mobile;
     Date applicationDate;
+    Long inspectorId;
+    Long applicantId;
+    Long applicationStatusId;
+    Long orgId;
 }
